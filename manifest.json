@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Udemy Voz en Español",
+  "version": "0.1.0",
+  "description": "Lee en voz alta la transcripción en español de Udemy, sincronizada con el video.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.udemy.com/course/*/learn/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
