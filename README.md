@@ -24,7 +24,7 @@ No traduce nada: usa la transcripción en español que Udemy ya ofrece y la lee 
 
 1. Descarga o clona este repositorio:
    ```bash
-   git clone https://github.com/<tu-usuario>/UdemySpanishVoice.git
+   git clone https://github.com/erikrs92/UdemySpanishVoice.git
    ```
 2. En Edge abre `edge://extensions` (en Chrome, `chrome://extensions`).
 3. Activa el **Modo de desarrollador**.
